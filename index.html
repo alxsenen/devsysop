@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
 
@@ -85,8 +85,8 @@
   <section id="servicios" class="container section">
     <div class="section-head">
       <span class="eyebrow">Servicios</span>
-      <h2>Paquetes claros, con alcance y precio definidos</h2>
-      <p class="muted" style="font-size: 17px">Sabés qué vas a recibir, cuándo y cuánto cuesta antes de empezar. La mayoría de nuestros clientes arranca con la auditoría.</p>
+      <h2>Servicios a la medida de tu empresa</h2>
+      <p class="muted" style="font-size: 17px">Antes de empezar te armamos una propuesta con alcance, plazos y precio, pensada para tu empresa. La mayoría de nuestros clientes arranca con la auditoría.</p>
     </div>
     <div class="grid services-grid">
       <article class="card featured">
@@ -94,34 +94,32 @@
         <h3>Auditoría de infraestructura y costos</h3>
         <p>Revisamos tu cloud, seguridad y procesos de deploy. Te entregamos un informe con los problemas y un plan de mejoras priorizado.</p>
         <ul><li>Entrega en 2 semanas</li><li>Ahorros de costo identificados</li><li>Reunión de presentación incluida</li></ul>
-        <div class="price-box"><span class="price-from">Desde</span><table class="price-table"><thead><tr><th scope="col"><span class="sr">Moneda</span></th><th scope="col">Sin IVA</th><th scope="col">Con IVA</th></tr></thead><tbody><tr class="usd"><th scope="row">USD</th><td>1.200</td><td>1.464</td></tr><tr><th scope="row">UYU</th><td>48.000</td><td>58.560</td></tr></tbody></table></div>
+        
       </article>
       <article class="card">
         <h3>CI/CD y deploys automáticos</h3>
         <p>Pipelines que prueban, construyen y publican tu código solos. Ambientes de desarrollo, staging y producción separados.</p>
         <ul><li>GitHub Actions o GitLab CI</li><li>Rollback en un clic</li><li>Documentación para tu equipo</li></ul>
-        <div class="price-box"><span class="price-from">Desde</span><table class="price-table"><thead><tr><th scope="col"><span class="sr">Moneda</span></th><th scope="col">Sin IVA</th><th scope="col">Con IVA</th></tr></thead><tbody><tr class="usd"><th scope="row">USD</th><td>2.200</td><td>2.684</td></tr><tr><th scope="row">UYU</th><td>88.000</td><td>107.360</td></tr></tbody></table></div>
+        
       </article>
       <article class="card">
         <h3>Contenerización y migración a Kubernetes</h3>
         <p>Llevamos tus aplicaciones web a contenedores y las movemos a Kubernetes, en la nube (AWS, GCP, Azure) o en tus propios servidores, sin cortar el servicio.</p>
         <ul><li>Contenerización de aplicaciones con Docker</li><li>Infraestructura como código con Terraform y GitOps</li><li>Plan de migración por etapas</li></ul>
-        <p class="price">Cotización a medida</p>
       </article>
       <article class="card">
         <h3>Seguridad y actualización de servidores</h3>
         <p>Corregimos vulnerabilidades y ponemos al día tus servidores y servicios críticos, sin perder datos ni cortar el servicio.</p>
         <ul><li>Corrección de vulnerabilidades en PHP y Nginx</li><li>Migraciones de correo, como Zimbra 8.8.15 a Zimbra 10</li><li>Actualización y hardening de servidores Linux</li></ul>
-        <p class="price">Cotización a medida</p>
       </article>
       <article class="card">
         <h3>Soporte mensual de plataforma</h3>
         <p>Tu equipo de DevOps externo: mantenimiento, actualizaciones, guardias y mejoras continuas, por un abono fijo.</p>
-        <ul><li>Desde 10 horas al mes</li><li>Respuesta a incidentes</li><li>Reporte mensual</li></ul>
-        <div class="price-box"><span class="price-from">Desde, por mes</span><table class="price-table"><thead><tr><th scope="col"><span class="sr">Moneda</span></th><th scope="col">Sin IVA</th><th scope="col">Con IVA</th></tr></thead><tbody><tr class="usd"><th scope="row">USD</th><td>650</td><td>793</td></tr><tr><th scope="row">UYU</th><td>26.000</td><td>31.720</td></tr></tbody></table></div>
+        <ul><li>Mantenimiento y actualizaciones</li><li>Respuesta a incidentes</li><li>Reporte mensual</li></ul>
+        
       </article>
-    </div>ßß
-    <p class="small" style="margin-top: 16px; font-size: 13px">Los valores en pesos uruguayos se calcularon a 1 USD = 40 UYU y pueden ajustarse según la cotización.</p>
+    </div>
+    <p class="muted" style="margin-top: 24px">Cada proyecto es distinto, así que cotizamos a medida. <a href="https://wa.me/59897435356?text=Hola%2C%20quiero%20consultar%20por%20los%20servicios%20de%20DevSysOp">Escribinos</a> y te armamos una propuesta.</p>
   </section>
 
   <section id="proceso" class="band">
@@ -169,14 +167,15 @@
   </section>
 
   <section class="container" style="padding-bottom: 96px">
-    <div class="case">
-      <div class="case-copy">
-        <span class="eyebrow">Primer cliente</span>
-        <h3>Óptica Briozzo: todos sus puestos de trabajo, listos para usar</h3>
-        <p class="muted">Instalamos y configuramos todas las computadoras de la óptica: entorno de escritorio, impresoras, drivers y accesos de cada usuario. También les dimos soporte técnico tipo help desk para que el equipo trabajara sin interrupciones.</p>
-        <p class="small"><a href="https://opticabriozzo.uy/" target="_blank" rel="noopener">opticabriozzo.uy</a></p>
-      </div>
-      <blockquote>“Nos dejaron todas las computadoras, impresoras y accesos funcionando, y cada vez que necesitamos algo respondieron rápido. Muy recomendables.”<cite>— Luis Briozzo, Óptica Briozzo</cite></blockquote>
+    <div class="section-head">
+      <span class="eyebrow">Clientes</span>
+      <h2>Clientes contentos con nuestro trabajo</h2>
+      <p class="muted" style="font-size: 17px">Lo que más nos importa es que cada cliente quede tranquilo: que todo funcione y que sepa que puede contar con nosotros.</p>
+    </div>
+    <div class="grid">
+        <div class="problem"><h3>Respuesta rápida</h3><p>Cuando algo falla, respondemos en el día y te mantenemos al tanto hasta resolverlo.</p></div>
+        <div class="problem"><h3>Trato directo</h3><p>Hablás siempre con las mismas personas, que conocen tu empresa y tu infraestructura.</p></div>
+        <div class="problem"><h3>Todo documentado</h3><p>Te dejamos todo explicado, para que tu equipo entienda cómo funciona y no dependa de nosotros.</p></div>
     </div>
   </section>
 
